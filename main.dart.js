@@ -13397,7 +13397,7 @@ cTG(){var s=0,r=A.u(t.H),q,p,o,n,m,l,k
 var $async$cTG=A.v(function(a,b){if(a===1)return A.q(b,r)
 for(;;)switch(s){case 0:if($.aT==null)A.cQ7()
 $.aT.toString
-A.dDI(200,"1.0.196")
+A.dDI(201,"1.0.197")
 if($.aT==null)A.cQ7()
 q=$.aT
 q.toString
@@ -36948,7 +36948,7 @@ this.c=c},
 d9h(a,b){var s=B.a.j(b)
 if(s.length!==0)return s
 return a==="monthly-a4-manual-edit"?"manual":""},
-dCE(a){var s,r,q,p,o,n,m,l,k,j=A.D("\\|a4-comment-v(14|13|12|11)\\|",!0,!1,!1,!1).cX(a)
+dCE(a){var s,r,q,p,o,n,m,l,k,j=A.D("\\|a4-comment-v(15|14|13|12|11)\\|",!0,!1,!1,!1).cX(a)
 if(j==null)return B.w
 s=j.b
 r=s[1]
@@ -37077,20 +37077,20 @@ m=new A.cLy(d4)
 l=d3.$1("\ucd9c\uacb0")
 k=""
 if(d5.$1(l)){j=J.m(d4.$2(l,c8),0)&&J.m(d4.$2(l,c9),0)
-if(j){k="\uc774\ubc88 \ub2ec\uc5d0\ub294 \uc218\uc5c5 \uc2dc\uac04\uc5d0 \ub9de\ucdb0 \ub4f1\uc6d0\ud588\uace0"
-i="\uc774\ubc88 \ub2ec\uc5d0\ub294 \uc218\uc5c5 \uc2dc\uac04\uc5d0 \ub9de\ucdb0 \ub4f1\uc6d0\ud588\uc2b5\ub2c8\ub2e4."}else i=m.$1(l)}else{i=""
+if(j){k="\uc218\uc5c5 \uc2dc\uac04\uc5d0 \ub9de\ucdb0 \ub4f1\uc6d0\ud588\uace0"
+i="\uc218\uc5c5 \uc2dc\uac04\uc5d0 \ub9de\ucdb0 \ub4f1\uc6d0\ud588\uc2b5\ub2c8\ub2e4."}else i=m.$1(l)}else{i=""
 j=!1}h=d3.$1("\uacfc\uc81c")
 g=d4.$2(h,"checkedCount")
 f=(g==null?0:g)>0&&J.m(d4.$2(h,d0),0)
 g=d4.$2(h,d0)
 e=(g==null?0:g)>0
-if(d5.$1(h))if(f)d="\uacfc\uc81c\ub97c \uc798 \ucc59\uaca8 \uc628 \uc810\uc744 \uce6d\ucc2c\ud574 \uc8fc\uace0 \uc2f6\uc2b5\ub2c8\ub2e4."
+if(d5.$1(h))if(f)d="\uacfc\uc81c\ub97c \uc798 \ucc59\uaca8 \uc654\uc2b5\ub2c8\ub2e4."
 else d=e?"\uacfc\uc81c\uc5d0\uc11c \ube60\uc9c4 \ubd80\ubd84\uc740 \ud568\uaed8 \uc9da\uace0, \ub2e4\uc74c \uc218\uc5c5\uc5d0\uc11c \ubcf4\uc644\ud55c \ub0b4\uc6a9\ub3c4 \uc0b4\ud53c\uaca0\uc2b5\ub2c8\ub2e4.":"\uacfc\uc81c\ub294 \uc5b4\ub514\uae4c\uc9c0 \ud574 \uc654\ub294\uc9c0 \ub2e4\uc74c \uc218\uc5c5\uc5d0\uc11c \ud568\uaed8 \ud655\uc778\ud558\uba70 \uc900\ube44\ub97c \ub3d5\uaca0\uc2b5\ub2c8\ub2e4."
 else d=""
 g=i.length!==0
 c=g?i:d
-if(g&&d.length!==0)if(j)c=k+", "+d
-else if(f)c="\uacfc\uc81c\ub97c \uc798 \ucc59\uaca8 \uc628 \uc810\uc740 \uce6d\ucc2c\ud574 \uc8fc\uace0, "+i
+if(g&&d.length!==0)if(j)c=f?k+", \uacfc\uc81c\ub3c4 \uc798 \ucc59\uaca8 \uc654\uc2b5\ub2c8\ub2e4.":k+", "+d
+else if(f)c="\uacfc\uc81c\ub294 \uc798 \ucc59\uaca8 \uc654\uace0, "+i
 else{b=d4.$2(l,c9)
 if((b==null?0:b)>0&&e){b=d4.$2(l,c8)
 c=((b==null?0:b)>0?"\uc9c0\uac01\ud55c \ub0a0\uc774 \uc788\uc5b4 \ub4f1\uc6d0 \uc2dc\uac04\uc744 \ud568\uaed8 \ud655\uc778\ud558\uace0, ":"")+"\uacb0\uc11d\ud55c \ub0a0\uc758 \uc218\uc5c5 \ub0b4\uc6a9\uacfc \ube60\uc9c4 \uacfc\uc81c\ub294 \ub2e4\uc74c \uc218\uc5c5\uc5d0\uc11c \ud568\uaed8 \uc9da\uc5b4 \ubcf4\uba70 \ud558\ub098\uc529 \ubcf4\uc644\ud558\uaca0\uc2b5\ub2c8\ub2e4."}else c=B.a.eK(i,A.D("\uaca0\uc2b5\ub2c8\ub2e4\\.$",!0,!1,!1,!1),"\uace0")+", "+d}if(c.length!==0)o.push(c)
@@ -39516,7 +39516,7 @@ s=A.b(s,s)
 if(b)s.h(0,"Content-Type","application/json")
 if(d!=null&&B.a.j(d).length!==0)s.h(0,"If-None-Match",B.a.j(d))
 s.h(0,"X-Dashboard-Client-Source",A.dwv(e==null?A.d4D():e))
-s.h(0,"X-Dashboard-Client-Version","1.0.196+200")
+s.h(0,"X-Dashboard-Client-Version","1.0.197+201")
 s.h(0,"X-Student-Data-Protocol","2")
 if(a)s.h(0,"X-Dashboard-Compact-Legacy","1")
 if(c)s.h(0,"X-Dashboard-Fallback-Full","1")
@@ -127322,7 +127322,7 @@ r=m.Q
 q=m.ch
 p=!s?"with-writing":"without-writing"
 s=r===B.xb
-o=s?"a4-comment-v14":"a4-comment-v11"
+o=s?"a4-comment-v15":"a4-comment-v12"
 n=s?"|prior:"+q:""
 return l.b+"|"+l.a+"|"+o+"|"+p+"|"+r.gazT()+n},
 gaPN(){var s,r,q,p,o=this.db
@@ -154204,7 +154204,7 @@ ale(a,b){var s=t.N
 s=A.b(s,s)
 s.h(0,"Accept","application/json")
 if(b)s.h(0,"Content-Type","application/json; charset=utf-8")
-s.h(0,"X-Dashboard-Client-Version","1.0.196+200")
+s.h(0,"X-Dashboard-Client-Version","1.0.197+201")
 s.h(0,"X-Student-Data-Protocol","2")
 if(a!=null&&B.a.j(a).length!==0)s.h(0,"If-None-Match",a)
 return s},
