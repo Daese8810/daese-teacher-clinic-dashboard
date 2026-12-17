@@ -13352,7 +13352,7 @@ cRf(){var s=0,r=A.v(t.H),q,p,o,n,m,l,k
 var $async$cRf=A.w(function(a,b){if(a===1)return A.r(b,r)
 for(;;)switch(s){case 0:if($.aR==null)A.cNH()
 $.aR.toString
-A.dAM(220,"1.0.216")
+A.dAM(221,"1.0.217")
 if($.aR==null)A.cNH()
 q=$.aR
 q.toString
@@ -19253,7 +19253,7 @@ ctH(a,b){return B.c.aL(A.of("","",B.dg,a,a.y),new A.ctI(b))},
 a9g(a){var s=A.of("","",B.dg,a,a.y)
 return new A.k(s,new A.ctJ(),A.m(s).k("k<1,q>")).cP(0)},
 d03(a){var s
-if(a.a!==B.bf||!B.aRc.l(0,B.a.j(a.b)))return!1
+if(a.a!==B.bf||!B.aRd.l(0,B.a.j(a.b)))return!1
 s=A.a9g(a)
 return s.a!==0&&s.df(0,B.du.gfc(B.du))&&s.aL(0,B.du.gfc(B.du))},
 d04(a){var s
@@ -39031,7 +39031,7 @@ s=A.b(s,s)
 if(b)s.h(0,"Content-Type","application/json")
 if(d!=null&&B.a.j(d).length!==0)s.h(0,"If-None-Match",B.a.j(d))
 s.h(0,"X-Dashboard-Client-Source",A.dtC(e==null?A.d22():e))
-s.h(0,"X-Dashboard-Client-Version","1.0.216+220")
+s.h(0,"X-Dashboard-Client-Version","1.0.217+221")
 s.h(0,"X-Student-Data-Protocol","2")
 if(a)s.h(0,"X-Dashboard-Compact-Legacy","1")
 if(c)s.h(0,"X-Dashboard-Fallback-Full","1")
@@ -69583,7 +69583,7 @@ A:{if(B.bP===b){r=!1
 break A}q=B.bf===b
 r=!0
 if(q&&c===3){if(!B.a.l(s,"\uc9113"))if(!B.a.l(s,"\uad6c\ubb38\uc5b4\ubc95")){r=$.DG()
-r=B.aRd.l(0,A.G(a,r,"").toLowerCase())}break A}if(q){r=B.a.l(s,"\uc911"+c)
+r=B.aRc.l(0,A.G(a,r,"").toLowerCase())}break A}if(q){r=B.a.l(s,"\uc911"+c)
 break A}if(B.bV===b){r=B.a.l(s,"\uace0"+c)
 break A}r=null}return r},
 cIV(){var s,r
@@ -152353,7 +152353,7 @@ al6(a,b){var s=t.N
 s=A.b(s,s)
 s.h(0,"Accept","application/json")
 if(b)s.h(0,"Content-Type","application/json; charset=utf-8")
-s.h(0,"X-Dashboard-Client-Version","1.0.216+220")
+s.h(0,"X-Dashboard-Client-Version","1.0.217+221")
 s.h(0,"X-Student-Data-Protocol","2")
 if(a!=null&&B.a.j(a).length!==0)s.h(0,"If-None-Match",a)
 return s},
@@ -248904,8 +248904,8 @@ B.azn=s(["SM","M"],t.s)
 B.OV=s(["J","F","M","A","M","J","J","\xc1","S","O","N","D"],t.s)
 B.cZ=s(["1","2","3","4","5","6","7","8","9","10","11","12"],t.s)
 B.OW=s(["HH:mm:ss (zzzz)","HH:mm:ss (z)","HH:mm:ss","HH:mm"],t.s)
-B.aLq={"don't":0,"doesn't":1,"didn't":2}
-B.aRg=new A.ce(B.aLq,3,t.M)
+B.aLp={"don't":0,"doesn't":1,"didn't":2}
+B.aRg=new A.ce(B.aLp,3,t.M)
 B.aMt={"isn't":0,"aren't":1,"wasn't":2,"weren't":3}
 B.aR3=new A.ce(B.aMt,4,t.M)
 B.azp=s([B.aRg,B.aR3],A.av("K<bE<d>>"))
@@ -251670,8 +251670,8 @@ B.aQq=new A.kQ(B.dz,B.vz)
 B.aQp=new A.kQ(B.ha,B.vz)
 B.Cr=new A.kQ(B.dh,B.vA)
 B.aIy=new A.ee([B.vN,B.abD,B.pA,B.FL,B.aSs,B.FL,B.a2T,B.FM,B.CT,B.xM,B.a2K,B.FV,B.ju,B.aQo,B.jv,B.aQn,B.l0,B.aQq,B.l1,B.aQp,B.mZ,B.Cr,B.n_,B.vB],t.Fp)
-B.aLz={"2026-02-16":0,"2026-02-17":1,"2026-02-18":2,"2026-03-02":3,"2026-05-24":4,"2026-05-25":5,"2026-06-03":6,"2026-08-17":7,"2026-09-24":8,"2026-09-25":9,"2026-09-26":10,"2026-10-05":11}
-B.aIz=new A.as(B.aLz,["\uc124\ub0a0 \uc5f0\ud734","\uc124\ub0a0","\uc124\ub0a0 \uc5f0\ud734","\ub300\uccb4\uacf5\ud734\uc77c","\ubd80\ucc98\ub2d8\uc624\uc2e0\ub0a0","\ub300\uccb4\uacf5\ud734\uc77c","\uc9c0\ubc29\uc120\uac70\uc77c","\ub300\uccb4\uacf5\ud734\uc77c","\ucd94\uc11d \uc5f0\ud734","\ucd94\uc11d","\ucd94\uc11d \uc5f0\ud734","\ub300\uccb4\uacf5\ud734\uc77c"],t.w)
+B.aLy={"2026-02-16":0,"2026-02-17":1,"2026-02-18":2,"2026-03-02":3,"2026-05-24":4,"2026-05-25":5,"2026-06-03":6,"2026-08-17":7,"2026-09-24":8,"2026-09-25":9,"2026-09-26":10,"2026-10-05":11}
+B.aIz=new A.as(B.aLy,["\uc124\ub0a0 \uc5f0\ud734","\uc124\ub0a0","\uc124\ub0a0 \uc5f0\ud734","\ub300\uccb4\uacf5\ud734\uc77c","\ubd80\ucc98\ub2d8\uc624\uc2e0\ub0a0","\ub300\uccb4\uacf5\ud734\uc77c","\uc9c0\ubc29\uc120\uac70\uc77c","\ub300\uccb4\uacf5\ud734\uc77c","\ucd94\uc11d \uc5f0\ud734","\ucd94\uc11d","\ucd94\uc11d \uc5f0\ud734","\ub300\uccb4\uacf5\ud734\uc77c"],t.w)
 B.aLW={"&amp;":0,"&lt;":1,"&gt;":2,"&quot;":3,"&#39;":4,"&nbsp;":5}
 B.aIA=new A.as(B.aLW,["&","<",">",'"',"'"," "],t.w)
 B.aLP={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Esc:49,Escape:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
@@ -251828,7 +251828,7 @@ B.aJf=new A.as(B.ab,["d","ccc","cccc","LLL","LLLL","L","MM-dd","MM-dd, EEE","LLL
 B.aIO=new A.as(B.aMK,[B.aJk,B.aJz,B.aIY,B.aJ0,B.aK5,B.aJm,B.aJx,B.aJ6,B.aK_,B.aJI,B.aKd,B.aJg,B.aK1,B.Yc,B.Yc,B.aJ4,B.p5,B.aJd,B.aJc,B.aK3,B.aJX,B.aJ2,B.aIZ,B.aJq,B.p5,B.aJH,B.aKe,B.aJs,B.aJe,B.aIU,B.aJJ,B.aJV,B.aIS,B.aIR,B.p5,B.aJW,B.aK9,B.aKb,B.aJo,B.aJ8,B.aJ3,B.aJp,B.aJn,B.aJa,B.aJC,B.aJ9,B.aJD,B.aJU,B.aJ5,B.aJO,B.aJu,B.aJ_,B.aK6,B.aIV,B.aJM,B.aKa,B.aJw,B.aK7,B.aK4,B.aJ1,B.aJi,B.aJE,B.aJv,B.aJQ,B.aJj,B.Yb,B.aIT,B.aJP,B.Yb,B.aJt,B.aJl,B.aJ7,B.aIX,B.aJr,B.aJN,B.aJA,B.aJY,B.aJB,B.aKc,B.aK2,B.aJR,B.Yd,B.Yd,B.aK0,B.aIW,B.aJF,B.aK8,B.aJh,B.p5,B.aJZ,B.aJL,B.aJG,B.aJb,B.aJT,B.aJK,B.aJS,B.aJy,B.aJf],t.vb)
 B.aM7={"\uc6d4":0,"\ud654":1,"\uc218":2,"\ubaa9":3,"\uae08":4}
 B.aIP=new A.as(B.aM7,[1,2,3,4,5],t.eL)
-B.aLy={difficulty:0,homeworkTime:1,friends:2,teacherRelation:3,classFit:4,schedule:5,homeworkLoad:6}
+B.aLx={difficulty:0,homeworkTime:1,friends:2,teacherRelation:3,classFit:4,schedule:5,homeworkLoad:6}
 B.aDY=s(["\ub108\ubb34 \uc26c\uc6c0","\uc801\uc808\ud568","\uc870\uae08 \uc5b4\ub824\uc6c0","\ub9e4\uc6b0 \uc5b4\ub824\uc6c0","\uae30\ud0c0"],t.s)
 B.azc=s(["30\ubd84 \uc774\ud558","31~60\ubd84","61~90\ubd84","91~120\ubd84","120\ubd84 \ucd08\uacfc\xb7\uc644\ub8cc \ubabb \ud568","\uae30\ud0c0"],t.s)
 B.aGc=s(["\uce5c\ud55c \uce5c\uad6c\uac00 \uc788\uc74c","\ubb34\ub09c\ud558\uac8c \uc5b4\uc6b8\ub9bc","\uc544\uc9c1 \uc5b4\uc0c9\ud568","\uc8fc\ub85c \ud63c\uc790 \uc788\uc74c","\uac08\ub4f1 \uc788\uc74c","\uae30\ud0c0"],t.s)
@@ -251836,9 +251836,9 @@ B.azd=s(["\uc9c8\ubb38\uacfc \ub300\ud654\uac00 \ud3b8\ud568","\ub300\uccb4\ub85
 B.au4=s(["\uc801\ud569\ud568","\uc218\uc900\ubcf4\ub2e4 \ub0ae\uc74c","\uc57d\uac04 \ub192\uc740 \ud3b8","\ub9ce\uc774 \ub192\uc740 \ud3b8","\ub9ce\uc774 \ub0ae\uc740 \ud3b8","\uc2dc\uac04\ud45c \ub54c\ubb38\uc5d0 \uc784\uc2dc \ubc30\uc815","\uae30\ud0c0"],t.s)
 B.asY=s(["\ubd80\ub2f4 \uc5c6\uc74c","\uc57d\uac04 \ubd80\ub2f4\ub418\uc9c0\ub9cc \uac00\ub2a5","\uc790\uc8fc \ud53c\uace4\ud558\uac70\ub098 \uc9c0\uac01\ud568","\ub2e4\ub978 \uc77c\uc815\uacfc \ucda9\ub3cc","\uacc4\uc18d \ub2e4\ub2c8\uae30 \uc5b4\ub824\uc6c0","\uae30\ud0c0"],t.s)
 B.axj=s(["\ubd80\ub2f4 \uc5c6\uc74c","\uc801\uc808\ud568","\uc591\uc774 \ub9ce\uc74c","\ub09c\uc774\ub3c4\uac00 \ub192\uc74c","\uc2dc\uac04\uc774 \ubd80\uc871\ud568","\ud558\uae30 \uc2eb\uac70\ub098 \ub3d9\uae30\uac00 \uc5c6\uc74c","\uac00\uc815 \ub3c4\uc6c0\uc774 \ud544\uc694\ud568","\uae30\ud0c0"],t.s)
-B.aIQ=new A.as(B.aLy,[B.aDY,B.azc,B.aGc,B.azd,B.au4,B.asY,B.axj],t.VJ)
-B.aLx={Accept:0}
-B.p6=new A.as(B.aLx,["application/json"],t.w)
+B.aIQ=new A.as(B.aLx,[B.aDY,B.azc,B.aGc,B.azd,B.au4,B.asY,B.axj],t.VJ)
+B.aLw={Accept:0}
+B.p6=new A.as(B.aLw,["application/json"],t.w)
 B.aLK={relative_clause:0,participle:1,passive_voice:2,agreement:3,parallelism:4,conjunction_preposition:5,infinitive_gerund:6,comparison:7,inversion_emphasis:8,subjunctive:9,pronoun_reference:10,article_noun_count:11,tense_aspect:12,modifier_adjective_adverb:13}
 B.avH=s(["\uad00\uacc4\ub300\uba85\uc0ac","\uad00\uacc4\ub300\uba85","what","which","who","whom","whose"],t.s)
 B.aEB=s(["participle","gerund","p.p.","particip"],t.s)
@@ -251858,15 +251858,15 @@ B.aKf=new A.as(B.aLK,[B.avH,B.aEB,B.az5,B.aAK,B.aFZ,B.asx,B.ast,B.az2,B.avm,B.aF
 B.aMB={"iso_8859-1:1987":0,"iso-ir-100":1,"iso_8859-1":2,"iso-8859-1":3,latin1:4,l1:5,ibm819:6,cp819:7,csisolatin1:8,"iso-ir-6":9,"ansi_x3.4-1968":10,"ansi_x3.4-1986":11,"iso_646.irv:1991":12,"iso646-us":13,"us-ascii":14,us:15,ibm367:16,cp367:17,csascii:18,ascii:19,csutf8:20,"utf-8":21}
 B.fr=new A.aaF()
 B.aKg=new A.as(B.aMB,[B.fs,B.fs,B.fs,B.fs,B.fs,B.fs,B.fs,B.fs,B.fs,B.fr,B.fr,B.fr,B.fr,B.fr,B.fr,B.fr,B.fr,B.fr,B.fr,B.fr,B.aA,B.aA],A.av("as<d,Et>"))
-B.aLt={attendance:0,homework:1,word:2,listening:3,clinicMissing:4}
+B.aLs={attendance:0,homework:1,word:2,listening:3,clinicMissing:4}
 B.oE=s(["\ubbf8\ud655\uc778","\ubb38\uc81c\uc5c6\uc74c","\uad00\ucc30 \ud544\uc694","\uc989\uc2dc \uc870\uce58 \ud544\uc694"],t.s)
-B.aKh=new A.as(B.aLt,[B.oE,B.oE,B.oE,B.oE,B.oE],t.VJ)
-B.aLw={feedback:0,fatigue:1,resistance:2,motivation:3}
+B.aKh=new A.as(B.aLs,[B.oE,B.oE,B.oE,B.oE,B.oE],t.VJ)
+B.aLv={feedback:0,fatigue:1,resistance:2,motivation:3}
 B.aDk=s(["\uc804\ud654 \uc0c1\ub2f4","\ub300\uba74 \uc0c1\ub2f4","\ubb38\uc790\xb7\uba54\uc2e0\uc800","\uc628\ub77c\uc778 \ub9ac\ud3ec\ud2b8","\uc5f0\ub77d\ud588\uc73c\ub098 \uc5f0\uacb0 \uc548 \ub428","\uae30\ud0c0"],t.s)
 B.azs=s(["\ud53c\ub85c\uac10 \uc5c6\uc74c","\uac00\ub054 \ud53c\uace4\ud574\ud568","\uc218\uc5c5 \ub2f9\uc77c \ud53c\uace4\ud574\ud568","\uc790\uc8fc \ud53c\uace4\ud574\ud568","\uc218\uba74\xb7\uc77c\uc0c1\uc0dd\ud65c\uc5d0 \uc601\ud5a5 \uc788\uc74c","\uacc4\uc18d \ub2e4\ub2c8\uae30 \uc5b4\ub824\uc6b8 \uc815\ub3c4","\uc798 \ubaa8\ub974\uaca0\uc74c","\uae30\ud0c0"],t.s)
 B.ayo=s(["\uac70\ubd80\uac10 \uc5c6\uc74c","\uac00\ub054 \uac00\uae30 \uc2eb\ub2e4\uace0 \ud568","\uc219\uc81c\ub9cc \uac70\ubd80\ud568","\uc218\uc5c5 \uc804 \ubc18\ubcf5\uc801\uc73c\ub85c \uac70\ubd80\ud568","\uc9c0\uac01\xb7\uacb0\uc11d\uc73c\ub85c \uc774\uc5b4\uc9d0","\uc26c\uac70\ub098 \uadf8\ub9cc\ub450\uace0 \uc2f6\ub2e4\uace0 \ud568","\uc798 \ubaa8\ub974\uaca0\uc74c","\uae30\ud0c0"],t.s)
 B.ax1=s(["\ud06c\uac8c \uc88b\uc544\uc9d0","\uc870\uae08 \uc88b\uc544\uc9d0","\ubcc0\ud654 \uc5c6\uc74c","\uc870\uae08 \ub0ae\uc544\uc9d0","\ud06c\uac8c \ub0ae\uc544\uc9d0","\ub3d9\uae30\uac00 \uac70\uc758 \uc5c6\uc74c","\uc798 \ubaa8\ub974\uaca0\uc74c","\uae30\ud0c0"],t.s)
-B.aKi=new A.as(B.aLw,[B.aDk,B.azs,B.ayo,B.ax1],t.VJ)
+B.aKi=new A.as(B.aLv,[B.aDk,B.azs,B.ayo,B.ax1],t.VJ)
 B.BQ={blank_early:0,blank_middle:1,blank_late:2,blank_answer_transform:3,grammar_abc_box:4,grammar_underline:5,grammar_underline_count_word:6,grammar_underline_count_phrase:7,grammar_underline_all_word:8,grammar_underline_all_phrase:9,vocab_abc_box:10,vocab_underline:11,summary_two_blanks:12,summary_three_blanks:13,unknown_information:14,inappropriate_inference:15,unanswerable_question:16,content_true_ko:17,content_true_en:18,content_true_all:19,content_false_ko:20,content_false_en:21,content_false_all:22,question_answer:23,definition_match:24,topic_inference:25,title_inference:26,author_claim:27,main_idea_basic:28,main_idea_advanced:29,purpose:30,mood_emotion:31,order_sequence:32,sentence_insertion:33,sentence_deletion:34,implied_meaning:35}
 B.ef=new A.as(B.BQ,["\ube48\uce78\ucd94\ub860(\ucd08\ubc18)","\ube48\uce78\ucd94\ub860(\uc911\ubc18)","\ube48\uce78\ucd94\ub860(\ud6c4\ubc18)","\ube48\uce78\ucd94\ub860(\uc815\ub2f5 \ubcc0\ud615)","ABC \ub124\ubaa8\uc5b4\ubc95","\ubc11\uc904\uc5b4\ubc95","\ubc11\uc904\uc5b4\ubc95(\uac1c\uc218, \ub2e8\uc5b4 \ub2e8\uc704)","\ubc11\uc904\uc5b4\ubc95(\uac1c\uc218, \uad6c\uc808 \ub2e8\uc704)","\ubc11\uc904\uc5b4\ubc95(\ubaa8\ub450 \uc120\ud0dd, \ub2e8\uc5b4 \ub2e8\uc704)","\ubc11\uc904\uc5b4\ubc95(\ubaa8\ub450 \uc120\ud0dd, \uad6c \ub2e8\uc704)","ABC \ub124\ubaa8\uc5b4\ud718","\ubc11\uc904\uc5b4\ud718","\ubb38\ub2e8\uc694\uc57d(\ube48\uce78 2\uac1c)","\ubb38\ub2e8\uc694\uc57d(\ube48\uce78 3\uac1c)","\uc54c \uc218 \uc5c6\ub294 \uc815\ubcf4","\ubd80\uc801\uc808\ud55c \ucd94\ub860","\ub2f5\ud560 \uc218 \uc5c6\ub294 \uc9c8\ubb38","\ub0b4\uc6a9\uc77c\uce58(\ud55c\uae00 \uc120\uc9c0)","\ub0b4\uc6a9\uc77c\uce58(\uc601\uc5b4 \uc120\uc9c0)","\ub0b4\uc6a9\uc77c\uce58(\ubaa8\ub450 \uc120\ud0dd)","\ub0b4\uc6a9\ubd88\uc77c\uce58(\ud55c\uae00 \uc120\uc9c0)","\ub0b4\uc6a9\ubd88\uc77c\uce58(\uc601\uc5b4 \uc120\uc9c0)","\ub0b4\uc6a9\ubd88\uc77c\uce58(\ubaa8\ub450 \uc120\ud0dd)","\uc9c8\ubb38\uc5d0 \ub300\ud55c \ub2f5\ubcc0","\uc815\uc758\uc601\uc5ed","\uc8fc\uc81c\ucd94\ub860","\uc81c\ubaa9\ucd94\ub860","\ud544\uc790\uc8fc\uc7a5","\uc694\uc9c0\ucd94\ub860(\uae30\ubcf8 \ub09c\uc774\ub3c4)","\uc694\uc9c0\ucd94\ub860(\uc2ec\ud654 \ub09c\uc774\ub3c4)","\ubaa9\uc801","\ubd84\uc704\uae30/\uc2ec\uacbd","\uc21c\uc11c\ubc30\uc5f4","\ubb38\uc7a5\uc0bd\uc785","\ubb38\uc7a5\uc0ad\uc81c","\ud568\ucd95\uc758\ubbf8"],t.w)
 B.eG=new A.as(B.BQ,["blank","blank","blank","blank","grammar","grammar","grammar","grammar","grammar","grammar","vocabulary","vocabulary","blank","blank","content","content","content","content","content","content","content","content","content","content","vocabulary","main_idea","main_idea","main_idea","main_idea","main_idea","main_idea","main_idea","order","insertion","irrelevant","reference_inference"],t.w)
@@ -252835,10 +252835,10 @@ B.aLA={is:0,was:1,means:2}
 B.aRb=new A.ce(B.aLA,3,t.M)
 B.aMl={attendance:0,homework:1,dictation:2,material:3,assignmentNotice:4,clinicResult:5}
 B.CC=new A.ce(B.aMl,6,t.M)
+B.aLz={"[\ubca0\uc77c\ub9ac]\uc6d4\uc218\uace0\ub4f1\uc900\ube44\ubc18a":0,"[\ubca0\uc77c\ub9ac]\uc6d4\uc218\uace0\ub4f1\uc900\ube44\ubc18b":1,"[\ubca0\uc77c\ub9ac]\ud654\ubaa9\uace0\ub4f1\uc900\ube44\ubc18":2,"[\ubca0\uc77c\ub9ac]\uc6d4\uae08\uace0\ub4f1\uc900\ube44\ubc18":3}
+B.aRc=new A.ce(B.aLz,4,t.M)
 B.aM_={"\uc6d4\uae08 \uc9111S":0,"\uc6d4\uc218 \uc9111A":1,"\uc218\uae08 \uc9111B":2,"\uc6d4\uae08 \uc9112S":3,"\uc6d4\uc218 \uc9112A":4,"\uc218\uae08 \uc9112B":5,"\uc6d4\uae08 \uc9113S":6,"\uc6d4\uc218 \uc9113A":7,"\uc6d4\uae08 \uc9113B":8}
-B.aRc=new A.ce(B.aM_,9,t.M)
-B.aLp={"[\ubca0\uc77c\ub9ac]\uc6d4\uc218\uace0\ub4f1\uc900\ube44\ubc18a":0,"[\ubca0\uc77c\ub9ac]\uc6d4\uc218\uace0\ub4f1\uc900\ube44\ubc18b":1,"[\ubca0\uc77c\ub9ac]\ud654\ubaa9\uace0\ub4f1\uc900\ube44\ubc18":2}
-B.aRd=new A.ce(B.aLp,3,t.M)
+B.aRd=new A.ce(B.aM_,9,t.M)
 B.aMb={admin:0,teacher:1}
 B.aRe=new A.ce(B.aMb,2,t.M)
 B.aRf=new A.fI([10,11,12,13,133,8232,8233],t.Ih)
@@ -252873,8 +252873,8 @@ B.aLh={"canvaskit.js":0}
 B.aRn=new A.ce(B.aLh,1,t.M)
 B.aMe={type:0,group:1,grade:2,class:3,room:4,plan:5,option:6,team:7,vitamin:8,hepatitis:9,letter:10,answer:11,choice:12,section:13}
 B.aRo=new A.ce(B.aMe,14,t.M)
-B.aLr={a:0,an:1,the:2,my:3,your:4,his:5,her:6,its:7,our:8,their:9,this:10,that:11,these:12,those:13,some:14,any:15,each:16,every:17,one:18,two:19,three:20,four:21,five:22,six:23,seven:24,eight:25,nine:26,ten:27,many:28,much:29,few:30,several:31,another:32}
-B.kX=new A.ce(B.aLr,33,t.M)
+B.aLq={a:0,an:1,the:2,my:3,your:4,his:5,her:6,its:7,our:8,their:9,this:10,that:11,these:12,those:13,some:14,any:15,each:16,every:17,one:18,two:19,three:20,four:21,five:22,six:23,seven:24,eight:25,nine:26,ten:27,many:28,much:29,few:30,several:31,another:32}
+B.kX=new A.ce(B.aLq,33,t.M)
 B.aMx={attendance:0,homework:1,dictation:2,material:3,assignmentNotice:4,dailyTest:5,clinicResult:6}
 B.CE=new A.ce(B.aMx,7,t.M)
 B.aMw={"\ud654\ubaa9\uc9113b":0,"[\uc870\ub098\ub2e8]\ud654\ubaa9\uc9113b":1,"[\ubca0\uc77c\ub9ac]\uc6d4\uc218\uace0\ub4f1\uc900\ube44\ubc18a":2,"[\ubca0\uc77c\ub9ac]\uc6d4\uc218\uace0\ub4f1\uc900\ube44\ubc18b":3}
@@ -252910,8 +252910,8 @@ B.aLo={"\uc218\ub2a5\ub3c5\ud574flowlevel1":0,"\uc218\ub2a5\ub3c5\ud574flowlevel
 B.aRx=new A.ce(B.aLo,4,t.M)
 B.aM4={"\uace0\uc591\uc77c\uace01":0,"\ubd09\uc77c\ucc9c\uace01":1,"\uace0\uc591\uc77c\uace02":2}
 B.aRy=new A.ce(B.aM4,3,t.M)
-B.aLs={"\uc2a4\ud150":0,"\uc874":1,"\uc2a4\ud14c\uc774\uc2dc":2,"\ub2e4\ub098":3,"\uc870\ub098\ub2e8":4}
-B.aRz=new A.ce(B.aLs,5,t.M)
+B.aLr={"\uc2a4\ud150":0,"\uc874":1,"\uc2a4\ud14c\uc774\uc2dc":2,"\ub2e4\ub098":3,"\uc870\ub098\ub2e8":4}
+B.aRz=new A.ce(B.aLr,5,t.M)
 B.aRB=new A.ce(B.au,0,A.av("ce<aSz<fg>>"))
 B.aRD=new A.ce(B.au,0,A.av("ce<hU>"))
 B.be=new A.ce(B.au,0,t.M)
@@ -252943,8 +252943,8 @@ B.aLY={i:0,it:1,its:2,this:3,that:4,these:5,those:6,my:7,your:8,his:9,her:10,our
 B.aRM=new A.ce(B.aLY,23,t.M)
 B.aMp={job_expired:0,jobs_unavailable:1,generation_cancelled:2}
 B.aRN=new A.ce(B.aMp,3,t.M)
-B.aLv={click:0,touchstart:1,touchend:2,pointerdown:3,pointermove:4,pointerup:5}
-B.aRO=new A.ce(B.aLv,6,t.M)
+B.aLu={click:0,touchstart:1,touchend:2,pointerdown:3,pointermove:4,pointerup:5}
+B.aRO=new A.ce(B.aLu,6,t.M)
 B.aLV={"\uc8fc\ub514":0}
 B.bH=new A.ce(B.aLV,1,t.M)
 B.aRP=new A.fI([B.a2j,B.a2f],A.av("fI<jT>"))
@@ -252964,8 +252964,8 @@ B.aMG={"\ub3d9\uc544\uc218\ud504\ub9bc\uc218\ub2a5\uc5b4\ubc95\uc2e4\uc804":0,"\
 B.aRT=new A.ce(B.aMG,4,t.M)
 B.aRU=new A.fI([2,4],t.Ih)
 B.du=new A.fI([1,3,5],t.Ih)
-B.aLu={queued:0,running:1,completed:2,failed:3}
-B.aRV=new A.ce(B.aLu,4,t.M)
+B.aLt={queued:0,running:1,completed:2,failed:3}
+B.aRV=new A.ce(B.aLt,4,t.M)
 B.aa=new A.eh(4,"selected")
 B.a2A=new A.fI([B.aa],t.El)
 B.ag7=new A.Z(0.23529411764705882,0,0,0,B.t)
