@@ -11439,19 +11439,17 @@ this.c=this.a=null},
 bDV:function bDV(a,b,c){this.a=a
 this.b=b
 this.c=c},
-dAx(a,b,c,d){var s,r,q,p=new A.cKa(d,b),o=a.a,n=p.$1(o[0]),m=B.a.j(o[4]),l=o[3],k=$.cSK(),j=A.G(l,k,"").toLowerCase()
-l=m==="\ubca0\uc77c\ub9ac"
-if(l&&o[1]===B.bf&&j==="\uc218\uae08\uc9111a"){s=A.d5H(c,j,"\uc870\ub098\ub2e8")
-r=s==null?"":p.$1(s.a[0])
-return r.length===0?n:r}k=!0
-if(n.length===0)if(o[1]===B.bV)if(l){o=o[3]
-l=$.JB()
-o=!B.mX.l(0,A.G(o,l,"").toLowerCase())}else o=k
-else o=k
-else o=k
-if(o)return n
-q=A.d5H(c,j,m)
-return q==null?"":p.$1(q.a[0])},
+dAx(a,b,c,d){var s,r,q,p,o,n=new A.cKa(d,b),m=a.a,l=n.$1(m[0]),k=B.a.j(m[4]),j=m[3],i=$.cSK(),h=A.G(j,i,"").toLowerCase()
+j=k==="\ubca0\uc77c\ub9ac"
+if(j&&m[1]===B.bf&&h==="\uc218\uae08\uc9111a"){s=A.d5H(c,h,"\uc870\ub098\ub2e8")
+r=s==null?"":n.$1(s.a[0])
+return r.length===0?l:r}i=m[3]
+q=$.JB()
+if(!B.mX.l(0,A.G(i,q,"").toLowerCase())){i=m[3]
+p=A.G(i,q,"").toLowerCase()==="[\ubca0\uc77c\ub9ac]\ud654\ubaa9\uace0\ub4f1\uc900\ube44\ubc18"}else p=!0
+if(l.length!==0||m[1]!==B.bV||!j||!p)return l
+o=A.d5H(c,h,k)
+return o==null?"":n.$1(o.a[0])},
 d5H(a,b,c){var s,r,q,p,o,n
 for(s=a.$ti,r=new A.b2(a,a.gC(0),s.k("b2<R.E>")),s=s.k("R.E"),q=null;r.u();){p=r.d
 if(p==null)p=s.a(p)
@@ -13347,7 +13345,7 @@ cRw(){var s=0,r=A.v(t.H),q,p,o,n,m,l,k
 var $async$cRw=A.w(function(a,b){if(a===1)return A.r(b,r)
 for(;;)switch(s){case 0:if($.aR==null)A.cNX()
 $.aR.toString
-A.dB7(224,"1.0.220")
+A.dB7(225,"1.0.221")
 if($.aR==null)A.cNX()
 q=$.aR
 q.toString
@@ -39054,7 +39052,7 @@ s=A.b(s,s)
 if(b)s.h(0,"Content-Type","application/json")
 if(d!=null&&B.a.j(d).length!==0)s.h(0,"If-None-Match",B.a.j(d))
 s.h(0,"X-Dashboard-Client-Source",A.dtY(e==null?A.d2l():e))
-s.h(0,"X-Dashboard-Client-Version","1.0.220+224")
+s.h(0,"X-Dashboard-Client-Version","1.0.221+225")
 s.h(0,"X-Student-Data-Protocol","2")
 if(a)s.h(0,"X-Dashboard-Compact-Legacy","1")
 if(c)s.h(0,"X-Dashboard-Fallback-Full","1")
@@ -152475,7 +152473,7 @@ al6(a,b){var s=t.N
 s=A.b(s,s)
 s.h(0,"Accept","application/json")
 if(b)s.h(0,"Content-Type","application/json; charset=utf-8")
-s.h(0,"X-Dashboard-Client-Version","1.0.220+224")
+s.h(0,"X-Dashboard-Client-Version","1.0.221+225")
 s.h(0,"X-Student-Data-Protocol","2")
 if(a!=null&&B.a.j(a).length!==0)s.h(0,"If-None-Match",a)
 return s},
